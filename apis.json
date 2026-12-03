@@ -129,5 +129,17 @@
     "https": true,
     "cors": true,
     "rateLimit": "Varies by service"
+  },
+  {
+    "id": "melega_space_public_catalogue",
+    "name": "Melega Space Public API Catalogue",
+    "description": "Read-only beta catalogue of public Web3 data endpoints. Reasonable non-commercial polling with attribution.",
+    "category": "Finance",
+    "url": "https://melega.space/api/public/platform/catalogue",
+    "pricing": "free",
+    "documentation": "https://melega.space/developers",
+    "auth": false,
+    "https": true,
+    "cors": true
   }
 ]
