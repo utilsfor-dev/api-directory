@@ -129,5 +129,18 @@
     "https": true,
     "cors": true,
     "rateLimit": "Varies by service"
+  },
+  {
+    "id": "grexlabs",
+    "name": "GrexLabs",
+    "description": "OpenAI-compatible LLM API gateway routing 304 models from 25 labs, with 21 keyless free models.",
+    "category": "Development",
+    "url": "https://grexlabs.in",
+    "pricing": "freemium",
+    "documentation": "https://grexlabs.in/docs",
+    "auth": true,
+    "https": true,
+    "cors": null,
+    "rateLimit": "Not published for free tier"
   }
 ]
